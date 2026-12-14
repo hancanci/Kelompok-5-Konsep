@@ -1,0 +1,175 @@
+<!-- 12 · Profile -->
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrderNest — Profile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-orange': '#F59E0B',
+        'cream': '#FFF8ED',
+        'pure-white': '#FFFFFF',
+        'dark-charcoal': '#292524',
+        'primary-95': '#FFEEDE',
+        'primary-90': '#FFDDB8',
+        'primary-50': '#A76A00',
+        'primary-30': '#653E00',
+        'primary-20': '#472A00',
+        'secondary-95': '#F7F0E5',
+        'secondary-90': '#E8E2D7',
+        'neutral-40': '#635D5C',
+        'neutral-50': '#7C7674',
+        'success': '#006E2D',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFC8',
+        'on-success-container': '#002109',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'light-primary': '#F59E0B',
+        'light-on-primary': '#292524',
+        'light-primary-container': '#FFEEDE',
+        'light-on-primary-container': '#472A00',
+        'light-secondary': '#653E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7F0E5',
+        'light-on-secondary-container': '#292524',
+        'light-surface': '#FFF8ED',
+        'light-surface-container-low': '#F7F0E5',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#E8E2D7',
+        'light-on-surface': '#292524',
+        'light-on-surface-variant': '#635D5C',
+        'light-outline': '#7C7674',
+        'light-outline-variant': '#E8E2D7',
+        'light-inverse-surface': '#292524',
+        'light-inverse-on-surface': '#FFF8ED',
+      },
+      borderRadius: { 'sm': '8px', 'DEFAULT': '12px', 'md': '16px', 'lg': '20px', 'xl': '24px', 'full': '9999px' },
+      spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '12px', 'gutter-lg': '16px', 'gutter-xl': '24px', 'section': '32px', 'page-margin': '20px' },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '120ms', 'surface-enter': '240ms', 'surface-exit': '160ms' },
+      transitionDelay: { 'state-change': '0ms', 'surface-enter': '0ms', 'surface-exit': '0ms' },
+      transitionTimingFunction: { 'state-change': 'ease-out', 'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)', 'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)' },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <header class="sticky top-0 z-20 bg-light-surface/95 border-b border-light-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-9 h-9 rounded-full bg-light-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px] text-light-on-primary" aria-hidden="true">restaurant</span>
+        </div>
+        <div class="min-w-0">
+          <p class="font-headline text-title-md text-light-on-surface truncate">Saffron &amp; Crumb Bistro</p>
+          <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span class="font-mono text-mono-sm text-light-secondary">Table 08 · Dine-In</span>
+          </div>
+        </div>
+      </div>
+      <a href="../08-shopping-cart/ShoppingCart.html" aria-label="Open shopping cart with 3 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container border border-light-outline-variant shadow-sm text-light-on-surface shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+        <span class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums"><span>3</span></span>
+      </a>
+    </header>
+    <main class="flex flex-col gap-gutter-xl px-page-margin pt-gutter-lg">
+      <section class="bg-light-surface-container rounded-lg p-5 shadow-[0_8px_24px_-4px_rgba(41,37,36,0.06)] border border-light-outline-variant/60 flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCngLV0RhYSbCS5U_LQo2GkN_AILYqQIB_sVqfsJObrr-pvWlkd1E8uRdbrgw85DbirW0LjPsnFPRNr8LQyVttvikizDmRkXPcWrH6wFIeM_yeQD5YRBtC633VimEc70d47aPLEH0hqDO-Hbbp3XeQ5EkY_JI5grvvfFcbTvtmeN1q38QGKseYgWUvkULgJwuuxhnlT1Yg7XE2C7UTs8Ut08dehKo2Nj3g3EPIxMHQo39nOVw" alt="Clara Bennett" class="w-16 h-16 rounded-full object-cover border-2 border-light-primary shrink-0">
+        <div class="flex-1 min-w-0">
+          <h1 class="font-headline text-headline-md text-light-on-surface truncate">Clara Bennett</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant truncate">clara.bennett@gmail.com</p>
+        </div>
+        <button type="button" aria-label="Edit profile" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+      </section>
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface">Order History</h2>
+          <a href="../11-order-tracking/OrderTracking.html" class="font-body text-label-md text-light-secondary">View Active</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../11-order-tracking/OrderTracking.html" class="bg-light-surface-container rounded-lg p-4 border border-light-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-title-md text-light-on-surface tabular-nums">#ON-4821</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm">Preparing</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Saffron &amp; Crumb Bistro · Table 08</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">$27.00</span>
+          </a>
+          <div class="bg-light-surface-container rounded-lg p-4 border border-light-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-title-md text-light-on-surface tabular-nums">#ON-4719</span>
+                <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Completed</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Saffron &amp; Crumb Bistro · Nov 28</p>
+            </div>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">$19.50</span>
+          </div>
+        </div>
+      </section>
+      <section class="bg-light-surface-container rounded-lg border border-light-outline-variant/60 shadow-[0_8px_24px_-4px_rgba(41,37,36,0.06)] divide-y divide-light-outline-variant/60">
+        <a href="../04-qr-scanner/QrScanner.html" class="flex items-center justify-between p-4">
+          <div class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">qr_code_scanner</span><span class="font-body text-title-md text-light-on-surface">Scan New Table QR</span></div>
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="#" class="flex items-center justify-between p-4">
+          <div class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">settings</span><span class="font-body text-title-md text-light-on-surface">Settings</span></div>
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="#" class="flex items-center justify-between p-4">
+          <div class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">help_outline</span><span class="font-body text-title-md text-light-on-surface">Help &amp; Support</span></div>
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+      <a href="../03-login-register/LoginRegister.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-light-surface-container text-error border border-light-outline-variant font-body text-label-lg hover:bg-error-container/30">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span><span>Logout</span>
+      </a>
+    </main>
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container border-t border-light-outline-variant px-gutter-lg py-gutter-sm shadow-[0_-4px_20px_rgba(41,37,36,0.06)]">
+      <div class="grid grid-cols-4 gap-gutter-xs">
+        <a href="../05-home/Home.html" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span><span class="font-body text-label-sm">Home</span></a>
+        <a href="../06-menu/Menu.html" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span><span class="font-body text-label-sm">Menu</span></a>
+        <a href="../11-order-tracking/OrderTracking.html" class="flex flex-col items-center justify-center gap-1 py-1 text-light-on-surface-variant"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span><span class="font-body text-label-sm">Orders</span></a>
+        <a href="../12-profile/Profile.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-light-secondary"><span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">person</span><span class="font-body text-label-sm font-semibold">Profile</span></a>
+      </div>
+    </nav>
+  </div>
+</body></html>
